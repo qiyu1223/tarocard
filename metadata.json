@@ -1,0 +1,7 @@
+{
+  "name": "Taro Cards",
+  "description": "Use cards to show your ability",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
